@@ -1,0 +1,112 @@
+/* Global theme styles applied via html.dark class from ThemeProvider */
+
+/* Light mode defaults */
+body {
+  background-color: #ffffff;
+  color: #111827; /* gray-900 */
+}
+
+/* Dark mode: make body black, text white */
+html.dark body {
+  background-color: #0b0b0b; /* near-black */
+  color: #fafafa; /* near-white */
+}
+
+/* Make most surfaces dark */
+html.dark .ant-layout,
+html.dark .ant-layout-content,
+html.dark .ant-typography,
+html.dark .ant-breadcrumb,
+html.dark .ant-divider,
+html.dark .ant-card,
+html.dark .ant-card-bordered,
+html.dark .ant-table,
+html.dark .ant-table-container,
+html.dark .ant-table-thead > tr > th,
+html.dark .ant-table-tbody > tr > td,
+html.dark .ant-form,
+html.dark .ant-input,
+html.dark .ant-input-affix-wrapper,
+html.dark .ant-select-selector,
+html.dark .ant-select-dropdown,
+html.dark .ant-modal-content,
+html.dark .ant-modal-header,
+html.dark .ant-drawer-content,
+html.dark .ant-popover-inner,
+html.dark .ant-dropdown-menu,
+html.dark .ant-notification-notice,
+html.dark .ant-message-notice-content {
+  background-color: #0f0f0f !important; /* slightly lighter than body */
+  color: #fafafa !important;
+}
+
+/* Inputs and controls */
+html.dark .ant-input,
+html.dark .ant-input-affix-wrapper,
+html.dark .ant-select-selector,
+html.dark .ant-picker,
+html.dark .ant-picker-input > input,
+html.dark .ant-input-number,
+html.dark .ant-textarea {
+  background-color: #141414 !important;
+  color: #fafafa !important;
+  border-color: #262626 !important;
+}
+
+/* Buttons keep primary styling, but default ghost buttons should show white text */
+html.dark .ant-btn,
+html.dark .ant-btn-default {
+  color: #fafafa;
+  border-color: #303030;
+  background: #141414;
+}
+
+/* Tables borders */
+html.dark .ant-table,
+html.dark .ant-table-container,
+html.dark .ant-table-tbody > tr > td,
+html.dark .ant-table-thead > tr > th {
+  border-color: #1f1f1f !important;
+}
+
+/* Dropdown/menu items */
+/* Dropdown/menu items (excluding the sidebar menu) */
+html.dark .ant-dropdown-menu-item,
+html.dark .ant-dropdown-menu,
+html.dark .ant-popover-inner {
+  background: #0f0f0f !important;
+  color: #fafafa !important;
+}
+
+/* Preserve sidebar (Sider) blue theme in both modes */
+html.dark .ant-layout-sider,
+html.dark .ant-layout-sider-children,
+html.dark .ant-layout-sider .ant-menu,
+html.dark .ant-layout-sider .ant-menu-sub,
+html.dark .ant-layout-sider .ant-menu-item,
+html.dark .ant-layout-sider .ant-menu-item-selected,
+html.dark .ant-layout-sider .ant-menu-submenu-title {
+  background: #001529 !important;
+  color: rgba(255,255,255,0.85) !important;
+}
+
+/* Typography should inherit */
+html.dark .ant-typography,
+html.dark .ant-form-item-label > label {
+  color: #e5e7eb !important; /* gray-200 */
+}
+
+/* Header text becomes white in dark mode */
+html.dark .ant-layout-header,
+html.dark .ant-layout-header * {
+  color: #fafafa !important;
+}
+
+/* Disabled dropdown item (for email display) should still be visible */
+html.dark .ant-dropdown-menu-item-disabled {
+  color: #e5e7eb !important;
+  opacity: 0.9;
+}
+
+/* Keep sidebar as is (Sider has inline background #001529) */
+/* If you want darker sidebar in dark mode, override here. */
